@@ -1,0 +1,195 @@
+========================================================================
+SECTION A AUTOMATED REPORT (A1, A2, A4, A5, A6, A7, A10) — 2026-12-20 21:28:33
+========================================================================
+
+### [A5] DISPLAY SETTING & TEXT SIZE
+Monitor Count : 1
+  \\.\DISPLAY1 | Primary=True | Bounds=1280x720
+Windows Scale : 150% (AppliedDPI=144) | Accessibility Text Size: 100%
+
+### [A6] MACHINE INFO, DISK & DEFENDER
+Windows  : Microsoft Windows 11 Pro | DisplayVersion=25H2 | Build=26200.9818
+CPU      : 12th Gen Intel(R) Core(TM) i3-1215U | Cores=6 | Logical=8
+RAM      : Total=7.63 GB | Free=0.86 GB
+
+FriendlyName              MediaType BusType SizeGB
+------------              --------- ------- ------
+Micron_2400_MTFDKBA512QFM SSD       NVMe     476.9
+
+
+
+
+DriveLetter FileSystem DriveType SizeGB FreeGB
+----------- ---------- --------- ------ ------
+          D NTFS       Fixed      371.1   4.23
+          C NTFS       Fixed      104.6  17.17
+
+
+
+Defender : RealTimeProtection=False | AMService=False
+Defender Exclusions: (Needs Admin PowerShell to view)
+
+### [A4] HINDI FONT TEST OUTPUT (font-test.html in Chrome)
+dpr 1 | Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
+Nirmala UI 14 width 212.42 height 19
+Nirmala UI 14 width 223.7 height 19
+Nirmala UI 14 width 140.52 height 19
+Nirmala UI 14 width 277.11 height 19
+Nirmala UI 16 width 242.77 height 21
+Nirmala UI 16 width 255.66 height 21
+Nirmala UI 16 width 160.58 height 21
+Nirmala UI 16 width 316.69 height 21
+Mangal 14 width 255.47 height 23
+Mangal 14 width 250.47 height 23
+Mangal 14 width 155.86 height 23
+Mangal 14 width 311.02 height 23
+Mangal 16 width 291.95 height 27
+Mangal 16 width 286.25 height 27
+Mangal 16 width 178.13 height 27
+Mangal 16 width 355.45 height 27
+Noto Sans Devanagari 14 width 210.39 height 19
+Noto Sans Devanagari 14 width 221.3 height 19
+Noto Sans Devanagari 14 width 131.06 height 16
+Noto Sans Devanagari 14 width 255.83 height 16
+Noto Sans Devanagari 16 width 240.44 height 21
+Noto Sans Devanagari 16 width 252.91 height 21
+Noto Sans Devanagari 16 width 149.78 height 18
+Noto Sans Devanagari 16 width 292.38 height 18
+system-ui 14 width 212.42 height 19
+system-ui 14 width 223.7 height 19
+system-ui 14 width 140.63 height 19
+system-ui 14 width 277.55 height 19
+system-ui 16 width 242.77 height 21
+system-ui 16 width 255.66 height 21
+system-ui 16 width 160.7 height 21
+system-ui 16 width 317.19 height 21
+
+### [A10] CRASH / HANG HISTORY (RELIABILITY MONITOR)
+TimeGenerated       SourceName        ProductName  Message                                                             
+-------------       ----------        -----------  -------                                                             
+20-12-2026 07:36:14 Application Error scsecsvc.exe Faulting application name: scsecsvc.exe, version: 0.0.0.0, time     
+                                                   stamp: 0x00000000                                                   
+                                                   Faulting module name: unknown, version: 0.0.0.0, time stamp:        
+                                                   0x00000000                                                          
+                                                   Exception code: 0x00000000                                          
+                                                   Fault offset: 0x0000000000000000                                    
+                                                   Faulting process id: 0xB40                                          
+                                                   Faulting application start time: 0x1DD901B121FA7E1                  
+                                                   Faulting application path: C:\Program Files\Quick Heal\Quick Heal   
+                                                   Total Security\scsecsvc.exe                                         
+                                                   Faulting module path: unknown                                       
+                                                   Report Id: b2c39f75-919d-414b-b73d-282fe3087d15                     
+                                                   Faulting package full name:                                         
+                                                   Faulting package-relative application ID:                           
+16-12-2026 18:02:43 Application Error quickup.exe  Faulting application name: quickup.exe, version: 0.0.0.0, time      
+                                                   stamp: 0x00000000                                                   
+                                                   Faulting module name: unknown, version: 0.0.0.0, time stamp:        
+                                                   0x00000000                                                          
+                                                   Exception code: 0xc0000005                                          
+                                                   Fault offset: 0x00007ffc81f1156c                                    
+                                                   Faulting process id: 0x440C                                         
+                                                   Faulting application start time: 0x1DD8D5985122B0E                  
+                                                   Faulting application path: C:\Program Files\Quick Heal\Quick Heal   
+                                                   Total Security\quickup.exe                                          
+                                                   Faulting module path: unknown                                       
+                                                   Report Id: a1d3d8b2-ca10-4dad-9ce9-640d714193b4                     
+                                                   Faulting package full name:                                         
+                                                   Faulting package-relative application ID:
+
+### [A1] PACKAGE.JSON & LOCKFILE
+{
+  "name": "mocktestapp_updated",
+  "version": "1.0.0",
+  "description": "Ultimate Pro Mock Test Application",
+  "main": "src/main/main.js",
+  "author": "Ultimate Pro Mock Test",
+  "license": "ISC",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64",
+    "pack": "electron-builder --dir"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "electron-window-state": "^5.0.3"
+  },
+  "devDependencies": {
+    "electron": "^43.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.ultimatepro.mocktestapp",
+    "asar": true,
+    "asarUnpack": [
+      "**/node_modules/better-sqlite3/**/*",
+      "**/node_modules/bindings/**/*",
+      "**/node_modules/file-uri-to-path/**/*"
+    ],
+    "files": [
+      "src/**/*",
+      "package.json",
+      "!jsconfig.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Ultimate Pro Mock Test"
+    }
+  }
+}
+Lockfile copied safely to: D:\WebScraper\output\A1_package-lock.json (122.9 KB)
+
+### [A7] BETTER-SQLITE3 SQLITE VERSION & ELECTRON VERSION
+better-sqlite3 sqlite_version : [STDERR] C:\MockTestApp Updated\node_modules\bindings\bindings.js:121
+        throw e;
+        ^
+
+Error: The module '\\?\C:\MockTestApp Updated\node_modules\better-sqlite3\build\Release\better_sqlite3.node'
+was compiled against a different Node.js version using
+NODE_MODULE_VERSION 148. This version of Node.js requires
+NODE_MODULE_VERSION 137. Please try re-compiling or re-installing
+the module (for instance, using `npm rebuild` or `npm install`).
+    at Object..node (node:internal/modules/cjs/loader:2029:18)
+    at Module.load (node:internal/modules/cjs/loader:1594:32)
+    at Module._load (node:internal/modules/cjs/loader:1396:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.require (node:internal/modules/cjs/loader:1617:12)
+    at require (node:internal/modules/helpers:153:16)
+    at bindings (C:\MockTestApp Updated\node_modules\bindings\bindings.js:112:48)
+    at new Database (C:\MockTestApp Updated\node_modules\better-sqlite3\lib\database.js:48:64)
+    at Database (C:\MockTestApp Updated\node_modules\better-sqlite3\lib\database.js:11:10)
+    at [eval]:1:38 {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.18.0
+electron --version            : v43.0.0
+
+### [A2] DB FILE SIZES & SAFE-COPY PRAGMA / ROW COUNTS
+mocktest.db          : 5028.24 MB
+mocktest.db-wal      : Not present
+mocktest.db-shm      : Not present
+PRAGMA page_size        = 4096
+PRAGMA page_count       = 1287230
+PRAGMA freelist_count   = 0
+PRAGMA journal_mode     = wal
+PRAGMA user_version     = 0
+COUNT questions          = 278,400
+COUNT question_options   = 1,113,600
+COUNT attempts           = 8,639
+COUNT attempt_answers    = 1,555,233
+COUNT visit_logs         = 1,953,141
+COUNT settings_history   = 3
